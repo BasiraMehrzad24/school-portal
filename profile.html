@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h2>🎓 SmartLearn Academy</h2>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="courses.html">Courses</a>
+    <a href="contact.html">Contact</a>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+  <h1>SmartLearn Academy</h1>
+    <button id="themeToggle">Dark Mode</button>
+
+</header>
+<div class="card">
+  <h2>Student Profile</h2>
+  <div class="profileFlex">
+<div class="profileImage">
+  <img id="profilePhoto" src="image/basiramehrzad.PNG" alt="Student profile photo">
+    <label for="photoInput" class="changePhotoBtn">
+            +
+     </label>
+  <input type="file" id="photoInput" accept="image/*" hidden >
+</div>
+    <div class="profileInfo">
+      
+      <p id="pName"></p>
+      <p id="pAge"></p>
+      <p id="pGrade"></p>
+      <p id="status">Status: Active</p>
+
+
+      <div class="profileButtons">
+           <button id="showEmail">Show Email</button>
+           <button id="showPhone">Show Phone</button>
+           <button id="hideContact">Hide Contact Info</button>
+      </div>
+
+      <div class="contactPanel">
+       <h3>Contact Information</h3>
+        <p id="contactInfo"></p>
+      </div>
+      <input id="newStatus" placeholder="New Status">
+      <button id="updateStatus">Update Status</button>
+
+    </div>
+
+  </div>
+</div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

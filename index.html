@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartLearn Academy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h2>🎓 SmartLearn Academy</h2>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="courses.html">Courses</a>
+    <a href="contact.html">Contact</a>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+  <h1>SmartLearn Academy</h1>
+  <button id="themeToggle">Dark Mode</button>
+</header>
+    <p>Enroll and start your journey</p>
+
+    <div class="card">
+      <h3>Student Enrollment</h3>
+      <input id="name" placeholder="Student Name">
+      <p id="nameError" class="error"></p>
+
+      <input id="age" type="text" placeholder="Age">
+      <p id="ageError" class="error"></p>
+
+     <input id="grade" type="text" placeholder="Grade (1-12)">
+     <p id="gradeError" class="error"></p>
+
+     <button id="enrollBtn">Enroll Student</button>
+
+      <p id="message"></p>
+      <div id="summary"></div>
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Courses</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h2>🎓 SmartLearn Academy</h2>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="courses.html">Courses</a>
+    <a href="contact.html">Contact</a>
+  </aside>
+
+  <main class="main">
+   <header class="topbar">
+    <h1>SmartLearn Academy</h1>
+    <button id="themeToggle">Dark Mode</button>
+   </header>
+
+    <div>
+      <button data-filter="all">All</button>
+      <button data-filter="10">Grade 10</button>
+      <button data-filter="11">Grade 11</button>
+    </div>
+
+    <div id="coursesContainer" class="grid"></div>
+   <div class="newCourse">
+    <h3>Add Course</h3>
+    <input id="cName" placeholder="Course Name">
+    <input id="cInstructor" placeholder="Instructor">
+    <input id="cGrade" placeholder="Grade">
+    <input id="cDesc" placeholder="Description">
+    <input id="cImage" type="file" accept="image/*">
+    <button id="addCourse">Add Course</button>
+    </div>
+
+
+    <div id="details"></div>
+
+  </main> 
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
